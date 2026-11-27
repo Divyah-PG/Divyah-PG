@@ -40,5 +40,4 @@ Areas of Interest:
 
 To continuously develop my technical and analytical skills, gain practical experience through real-world projects, solve problems creatively and build a successful career in the technology industry.
 
-
 In
