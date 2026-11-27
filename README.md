@@ -1,10 +1,10 @@
-Hi, I am Divyah
+**Hi, I am Divyah**
 
 🎓BE Electronics and Communication Engineering Graduate
 
 Aspiring Data Analyst | Exploring AI and Data Analytics
 
-Currently Learning:
+## Currently Learning:
 
 🔸Python
 
@@ -20,7 +20,7 @@ Currently Learning:
 
 🔸Data Visualization and Data Cleaning
 
-Areas of Interest:
+  ## Areas of Interest:
 
 🔹Data Analytics and Business Intelligence
 
@@ -36,7 +36,7 @@ Areas of Interest:
 
 🔹Data-Driven Decision Making
 
-🖋️MY GOAL:
+**🖋️MY GOAL:**
 
 To continuously develop my technical and analytical skills, gain practical experience through real-world projects, solve problems creatively and build a successful career in the technology industry.
 
